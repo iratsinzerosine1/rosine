@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRATSINZE Rosine | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">IRATSINZE Rosine<span>.</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#calculator">Calculator</a></li>
+      <li><a href="#cv">CV</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">IRATSINZE<br /><span>Rosine</span></h1>
+        <p class="hero-role">Frontend Developer · Year II Computer Science</p>
+        <p class="hero-tagline">Crafting digital experiences that connect people to solutions — one line of code at a time.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="avatar-frame">
+          <div class="avatar-placeholder">
+            <span>IR </span>
+          </div>
+          <div class="avatar-ring"></div>
+          <div class="avatar-dot dot1"></div>
+          <div class="avatar-dot dot2"></div>
+          <div class="avatar-dot dot3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I am <strong>IRATSINZE Rosine</strong>, a passionate Computer Science student at <strong>Institut d'Enseignement Supérieur de Ruhengeri (INES-Ruhengeri)</strong>, currently in my second year of the FEB Day Program.</p>
+          <p>Born and raised in Rwanda, I discovered my love for technology early on. I believe that well-built digital products can transform communities — especially in growing tech hubs like Musanze.</p>
+          <p>My career goal is to become a skilled Full-Stack Developer, contributing to impactful digital solutions for Rwandan businesses and beyond, while continuously learning and growing as an engineer.</p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label">Program</span>
+              <span class="info-value">BSc Computer Science</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Year</span>
+              <span class="info-value">Year II — 2025/2026</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Institution</span>
+              <span class="info-value">INES-Ruhengeri</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-value">Musanze, Rwanda</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-skills-tags">
+          <h3>Core Competencies</h3>
+          <div class="tags-flex">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsive Design</span>
+            <span class="tag">Git & GitHub</span>
+            <span class="tag">Bootstrap</span>
+            <span class="tag">Flexbox</span>
+            <span class="tag">CSS Grid</span>
+            <span class="tag">DOM Manipulation</span>
+            <span class="tag">UI/UX Basics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">&#60;/&#62;</div>
+          <h3>HTML5</h3>
+          <p>Semantic markup, accessibility, structured layouts</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">✦</div>
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, animations, responsive design</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+          <span class="skill-pct">82%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">JS</div>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, events, ES6+ features</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+          <span class="skill-pct">75%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⎇</div>
+          <h3>GitHub</h3>
+          <p>Version control, branching, collaboration</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+          <span class="skill-pct">70%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">B</div>
+          <h3>Bootstrap</h3>
+          <p>Component library, grid system, utilities</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+          <span class="skill-pct">65%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⚙</div>
+          <h3>Problem Solving</h3>
+          <p>Logical thinking, debugging, algorithms</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+          <span class="skill-pct">78%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-thumb project-thumb-1">
+            <span class="project-thumb-label">
+              <img src="image1.jpg">
+            </span>
+          </div>
+          <div class="project-body">
+            <h3>Campus Library Manager</h3>
+            <p class="project-problem"><strong>Problem solved:</strong> Students struggled to track book availability and borrowing history at the campus library.</p>
+            <div class="project-tech">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+            </div>
+            <a href="#" class="project-link" aria-label="https://github.com/">View on GitHub →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-thumb project-thumb-2">
+            <span class="project-thumb-label">
+              <img src="image2.jpg">
+            </span>
+          </div>
+          <div class="project-body">
+            <h3>Musanze Weather Dashboard</h3>
+            <p class="project-problem"><strong>Problem solved:</strong> Farmers and residents in Musanze needed easy access to localized weather forecasts to plan activities.</p>
+            <div class="project-tech">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>API</span>
+            </div>
+            <a href="#" class="project-link" aria-label="https://github.com/">View on GitHub →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-thumb project-thumb-3">
+            <span class="project-thumb-label">    <img src="image3.jpg"></span>
+          </div>
+          <div class="project-body">
+            <h3>INES Student Result Tracker</h3>
+
+            <p class="project-problem"><strong>Problem solved:</strong> Students needed a simple interface to view and compute their semester grades and GPA progress.</p>
+            <div class="project-tech">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span>
+            </div>
+            <a href="#" class="project-link" aria-label="https://github.com/">View on GitHub →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULATOR — Student GPA -->
+  <section class="section calculator-section" id="calculator">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Student GPA Calculator</h2>
+        <p class="section-desc">Add your course marks below to compute your semester GPA and academic classification.</p>
+      </div>
+      <div class="calc-wrapper">
+        <div class="calc-inputs">
+          <div id="coursesContainer">
+            <div class="course-row">
+              <input type="text" class="course-name" placeholder="Course name (e.g. Web Design)" aria-label="Course name" />
+              <input type="number" class="course-mark" placeholder="Mark (0–100)" min="0" max="100" aria-label="Course mark" />
+              <input type="number" class="course-credits" placeholder="Credits" min="1" max="6" aria-label="Course credits" />
+              <button class="btn-remove" onclick="removeCourse(this)" aria-label="Remove course">✕</button>
+            </div>
+          </div>
+          <button class="btn btn-outline add-course-btn" id="addCourse">+ Add Course</button>
+          <div class="calc-error" id="calcError" role="alert"></div>
+          <button class="btn btn-primary calc-submit" id="calcSubmit">Calculate GPA</button>
+        </div>
+        <div class="calc-result" id="calcResult" aria-live="polite">
+          <div class="result-placeholder">
+            <span>Your GPA result will appear here</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CV SECTION -->
+  <section class="section cv-section" id="cv">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Curriculum Vitae</h2>
+      </div>
+      <div class="cv-layout">
+        <div class="cv-preview">
+          <div class="cv-doc">
+            <div class="cv-doc-header">
+              <h2>IRATSINZE Rosine</h2>
+              <p>Frontend Developer · Computer Science Student</p>
+              <p>iratsinzerosine1@gmail.com   Musanze, Rwanda</p>
+            </div>
+            <div class="cv-doc-section">
+              <h4>Education</h4>
+              <p><strong>BSc Computer Science</strong> — INES-Ruhengeri (2024–2027)</p>
+              <p>Year II FEB Day Program</p>
+            </div>
+            <div class="cv-doc-section">
+              <h4>Technical Skills</h4>
+              <p>HTML5 · CSS3 · JavaScript · GitHub · Bootstrap · Responsive Design</p>
+            </div>
+            <div class="cv-doc-section">
+              <h4>Projects</h4>
+              <p>Campus Library Manager · Musanze Weather Dashboard · INES Result Tracker</p>
+            </div>
+            <div class="cv-doc-section">
+              <h4>Languages</h4>
+              <p>Kinyarwanda (Native) · English (Fluent) · French (Intermediate)</p>
+            </div>
+          </div>
+        </div>
+        <div class="cv-download">
+          <p>Download a full copy of my CV for internship and job applications.</p>
+          <a href="cv.pdf" class="btn btn-primary" download aria-label="Download CV">⬇ Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon">✉</span>
+            <div>
+              <strong>Email</strong>
+              <p>iratsinzerosine1@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <p>+250 788 406222</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">💼</span>
+            <div>
+              <strong>LinkedIn</strong>
+              <p><a href="#">linkedin.com/in/rosine-iratsinze</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">⎇</span>
+            <div>
+              <strong>GitHub</strong>
+              <p><a href="https://github.com/">github.com/rosine-iratsinze</a></p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fname">Full Name</label>
+            <input type="text" id="fname" name="name" placeholder="Your full name" autocomplete="name" />
+            <span class="field-error" id="fnameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email</label>
+            <input type="email" id="femail" name="email" placeholder="your@email.com" autocomplete="email" />
+            <span class="field-error" id="femailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" name="subject" placeholder="What's this about?" />
+            <span class="field-error" id="fsubjectError"></span>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" rows="5" placeholder="Write your message here..."></textarea>
+            <span class="field-error" id="fmessageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Send Message</button>
+          <div class="form-success" id="formSuccess" role="alert"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="footerYear"></span> IRATSINZE Rosine · Built with HTML, CSS & JavaScript</p>
+      <p class="footer-sub">INES-Ruhengeri · Year II Computer Science · FEB Day Program</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+ss
